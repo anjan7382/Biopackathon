@@ -1,0 +1,32 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #d8f3dc;
+}
+
+h1 {
+  color: #1b5e20;
+}
+
+.hero img {
+  margin: 10px;
+}
+
+input, select {
+  padding: 10px;
+  margin: 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+#map {
+  height: 400px;
+  width: 90%;
+  margin: auto;
+  border-radius: 15px;
+}
+
+#stats {
+  margin-top: 15px;
+  font-size: 18px;
+}

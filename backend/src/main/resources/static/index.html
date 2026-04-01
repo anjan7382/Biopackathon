@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Eco Dashboard</title>
+
+<!-- ✅ GOOGLE MAPS API -->
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAarHQ2uWD3mpJbIg3wzRD7VYjY_R0H_MM&libraries=places"></script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🌱 Eco Package Tracking Dashboard</h1>
+<p>Track biodegradable packaging usage across cities in real-time</p>
+
+<div class="hero">
+  <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=http://3.110.117.158:3000/track/PKG-IND-0001">
+</div>
+
+<input id="searchBox" placeholder="Search city (Hyderabad, Bangalore...)">
+
+<select id="timeFilter">
+  <option value="1h">Last 1 Hour</option>
+  <option value="24h">Last 24 Hours</option>
+  <option value="7d">Last 7 Days</option>
+</select>
+
+<div id="map"></div>
+
+<div id="stats"></div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
